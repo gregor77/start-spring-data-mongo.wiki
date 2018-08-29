@@ -5,3 +5,4 @@ mongo는 document에 json object형태로 저장하기 때문에, front에서 �
 repository의 역할이 축소된다
 
 ## [0-N Schema design](https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1)
+* https://jdm.kr/blog/18
