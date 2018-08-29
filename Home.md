@@ -23,6 +23,6 @@
 
 #### Mongo vs Maria
 * 개발시점: Mongo 3.2.10 버전 (트랜잭션 관리 미지원, Mongo v4.0부터 support)
-![mongo vs maria](https://github.com/gregor77/start-spring-data-mongo/blob/master/mongo-vs-mysql.png)
-
+![mongo vs maria](https://github.com/gregor77/start-spring-data-mongo/blob/master/assets/mongo-vs-mysql.png)
+*
 
